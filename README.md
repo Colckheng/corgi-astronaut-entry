@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Colckheng/corgi-astronaut-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
 [![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/Colckheng/corgi-astronaut-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
 
+![Corgi astronaut slurping ramen in zero gravity](docs/entry.png)
+
 A single-file, dependency-free Python entry that paints a cheerful illustrated poster: a chubby orange-and-white corgi in a tiny white spacesuit, sealed in a bubble helmet, floating weightless inside a cozy spaceship cabin while slurping a bundle of instant ramen straight out of a red takeaway cup with a pair of wooden chopsticks.
 
 ## The picture
